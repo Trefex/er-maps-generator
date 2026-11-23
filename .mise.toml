@@ -7,3 +7,7 @@ _.python.venv = { path = ".venv", create = true } # create the venv if it doesn'
 [tasks.setup]
 description = "Install Python dependencies into the mise-managed virtualenv"
 run = "python -m pip install --upgrade pip && python -m pip install -r requirements.txt"
+
+[tasks.run]
+description = "Generate a route map PDF using the macOS Keychain (extra args after --)"
+run = "python generate-maps.py --username $USER --keychain_service GoogleMapsAPIKey"

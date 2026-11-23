@@ -28,6 +28,14 @@ mise run setup
 
 If `.venv` already exists from a different Python version, recreate it before running `mise run setup`; virtual environments are tied to the Python interpreter that created them.
 
+## Running
+
+```bash
+mise run run -- --origin "A" --destination "B" --output out.pdf
+```
+
+This runs `python generate-maps.py --username $USER --keychain_service GoogleMapsAPIKey`; arguments after `--` are appended.
+
 ## Configuration (Optional)
 
 You can avoid passing credential lookup options on every run by creating a local config file named `.er-maps-generator.json` in the project directory.
